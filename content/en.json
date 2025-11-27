@@ -1,0 +1,55 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "about": "About Us",
+    "notFound": "Page Not Found",
+    "backToHome": "Back to Home"
+  },
+  "navigation": {
+    "sidebar": "Sidebar",
+    "navbar": "Navbar",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "about": "About Us",
+    "routeNavigator": "Route Navigator Example",
+    "translationExample": "Translation Example"
+  },
+  "langSwitch": {
+    "title": "Language Switch"
+  },
+  "routeNavigator": {
+    "title": "Route Navigator Example",
+    "description": "This page demonstrates various ways to navigate routes using JavaScript.",
+    "currentLanguage": "Current Language",
+    "currentPath": "Current Path",
+    "selectTargetRoute": "Select Target Route",
+    "willNavigateTo": "Will navigate to",
+    "recommendedMethods": "Recommended Methods (Client-side routing, no page refresh)",
+    "withParams": "Navigation with Parameters",
+    "otherMethods": "Other Methods (Will refresh page)",
+    "newTab": "New Tab",
+    "codeExample": "Code Example"
+  },
+  "translationExample": {
+    "title": "Translation Example",
+    "description": "This page demonstrates interpolation and rich text localization.",
+    "interpolation": {
+      "title": "Interpolation / Variable Substitution",
+      "description": "Insert dynamic values into translated strings using {{variable}} syntax.",
+      "greeting": "Hello, {{name}}!",
+      "welcomeMessage": "Welcome to {{appName}}, {{name}}! You have {{count}} new messages.",
+      "codeExample": "Code Example"
+    },
+    "richText": {
+      "title": "Rich Text Localization",
+      "description": "Highlight or format specific parts of text in different languages.",
+      "highlightExample": "This is a text with <strong>important</strong> highlighted word.",
+      "boldExample": "Click <strong>here</strong> to learn more about <em>localization</em>.",
+      "linkExample": "Visit our <a href='https://example.com'>website</a> for more information.",
+      "codeExample": "Code Example"
+    }
+  }
+}
+

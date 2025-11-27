@@ -1,0 +1,55 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "about": "À propos de nous",
+    "notFound": "Page non trouvée",
+    "backToHome": "Retour à l'accueil"
+  },
+  "navigation": {
+    "sidebar": "Barre latérale",
+    "navbar": "Barre de navigation",
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "about": "À propos de nous",
+    "routeNavigator": "Exemple de navigateur de route",
+    "translationExample": "Exemple de traduction"
+  },
+  "langSwitch": {
+    "title": "Changer de langue"
+  },
+  "routeNavigator": {
+    "title": "Exemple de navigateur de route",
+    "description": "Cette page démontre diverses façons de naviguer entre les routes en utilisant JavaScript.",
+    "currentLanguage": "Langue actuelle",
+    "currentPath": "Chemin actuel",
+    "selectTargetRoute": "Sélectionner la route cible",
+    "willNavigateTo": "Naviguera vers",
+    "recommendedMethods": "Méthodes recommandées (Routage côté client, pas de rafraîchissement de page)",
+    "withParams": "Navigation avec paramètres",
+    "otherMethods": "Autres méthodes (Rafraîchira la page)",
+    "newTab": "Nouvel onglet",
+    "codeExample": "Exemple de code"
+  },
+  "translationExample": {
+    "title": "Exemple de traduction",
+    "description": "Cette page démontre l'interpolation et la localisation de texte enrichi.",
+    "interpolation": {
+      "title": "Interpolation / Substitution de variables",
+      "description": "Insérer des valeurs dynamiques dans les chaînes traduites en utilisant la syntaxe {{variable}}.",
+      "greeting": "Bonjour, {{name}} !",
+      "welcomeMessage": "Bienvenue sur {{appName}}, {{name}} ! Vous avez {{count}} nouveaux messages.",
+      "codeExample": "Exemple de code"
+    },
+    "richText": {
+      "title": "Localisation de texte enrichi",
+      "description": "Mettre en évidence ou formater des parties spécifiques du texte dans différentes langues.",
+      "highlightExample": "Ceci est un texte avec un mot <strong>important</strong> mis en évidence.",
+      "boldExample": "Cliquez <strong>ici</strong> pour en savoir plus sur la <em>localisation</em>.",
+      "linkExample": "Visitez notre <a href='https://example.com'>site web</a> pour plus d'informations.",
+      "codeExample": "Exemple de code"
+    }
+  }
+}
+

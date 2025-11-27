@@ -1,0 +1,55 @@
+{
+  "common": {
+    "welcome": "Bienvenido",
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "about": "Acerca de nosotros",
+    "notFound": "Página no encontrada",
+    "backToHome": "Volver al inicio"
+  },
+  "navigation": {
+    "sidebar": "Barra lateral",
+    "navbar": "Barra de navegación",
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "about": "Acerca de nosotros",
+    "routeNavigator": "Ejemplo de navegador de rutas",
+    "translationExample": "Ejemplo de traducción"
+  },
+  "langSwitch": {
+    "title": "Cambiar de idioma"
+  },
+  "routeNavigator": {
+    "title": "Ejemplo de navegador de rutas",
+    "description": "Esta página demuestra varias formas de navegar entre rutas usando JavaScript.",
+    "currentLanguage": "Idioma actual",
+    "currentPath": "Ruta actual",
+    "selectTargetRoute": "Seleccionar ruta objetivo",
+    "willNavigateTo": "Navegará a",
+    "recommendedMethods": "Métodos recomendados (Enrutamiento del lado del cliente, sin actualizar la página)",
+    "withParams": "Navegación con parámetros",
+    "otherMethods": "Otros métodos (Actualizará la página)",
+    "newTab": "Nueva pestaña",
+    "codeExample": "Ejemplo de código"
+  },
+  "translationExample": {
+    "title": "Ejemplo de traducción",
+    "description": "Esta página demuestra la interpolación y la localización de texto enriquecido.",
+    "interpolation": {
+      "title": "Interpolación / Sustitución de variables",
+      "description": "Insertar valores dinámicos en cadenas traducidas usando la sintaxis {{variable}}.",
+      "greeting": "¡Hola, {{name}}!",
+      "welcomeMessage": "¡Bienvenido a {{appName}}, {{name}}! Tienes {{count}} mensajes nuevos.",
+      "codeExample": "Ejemplo de código"
+    },
+    "richText": {
+      "title": "Localización de texto enriquecido",
+      "description": "Resaltar o formatear partes específicas del texto en diferentes idiomas.",
+      "highlightExample": "Este es un texto con una palabra <strong>importante</strong> resaltada.",
+      "boldExample": "Haz clic <strong>aquí</strong> para saber más sobre la <em>localización</em>.",
+      "linkExample": "Visita nuestro <a href='https://example.com'>sitio web</a> para más información.",
+      "codeExample": "Ejemplo de código"
+    }
+  }
+}
+
