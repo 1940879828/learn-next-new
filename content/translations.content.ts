@@ -2,6 +2,7 @@ import { t, type Dictionary } from "intlayer";
 import enTranslations from "./en.json";
 import frTranslations from "./fr.json";
 import esTranslations from "./es.json";
+import zhTranslations from "./zh.json";
 
 // 定义翻译值的类型：字符串或嵌套对象（使用接口避免循环引用）
 interface TranslationObject {
@@ -14,7 +15,8 @@ type TranslationValue = string | TranslationObject;
 function convertToIntlayerFormat(
   enObj: TranslationValue,
   frObj: TranslationValue | undefined,
-  esObj: TranslationValue | undefined
+  esObj: TranslationValue | undefined,
+  zhObj: TranslationValue | undefined
 ): TranslationValue {
   if (typeof enObj === "string") {
     // 如果是字符串，创建翻译对象
@@ -22,6 +24,7 @@ function convertToIntlayerFormat(
       en: enObj,
       fr: (typeof frObj === "string" ? frObj : enObj),
       es: (typeof esObj === "string" ? esObj : enObj),
+      zh: (typeof zhObj === "string" ? zhObj : enObj),
     });
   }
 
@@ -37,11 +40,15 @@ function convertToIntlayerFormat(
         const esValue = (typeof esObj === "object" && esObj !== null && !Array.isArray(esObj))
           ? esObj[key]
           : undefined;
+        const zhValue = (typeof zhObj === "object" && zhObj !== null && !Array.isArray(zhObj))
+          ? zhObj[key]
+          : undefined;
 
         result[key] = convertToIntlayerFormat(
           enValue,
           frValue,
-          esValue
+          esValue,
+          zhValue
         );
       }
     }
@@ -56,7 +63,8 @@ function convertToIntlayerFormat(
 const mainContent = convertToIntlayerFormat(
   enTranslations,
   frTranslations,
-  esTranslations
+  esTranslations,
+  zhTranslations
 );
 
 const translationsContent: Dictionary = {

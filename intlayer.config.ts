@@ -6,6 +6,7 @@ const config: IntlayerConfig = {
       Locales.ENGLISH,
       Locales.FRENCH,
       Locales.SPANISH,
+      Locales.CHINESE,
       // 你的其他语言
     ],
     defaultLocale: Locales.ENGLISH,

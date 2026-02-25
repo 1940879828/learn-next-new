@@ -1,0 +1,55 @@
+{
+  "common": {
+    "welcome": "欢迎",
+    "home": "首页",
+    "dashboard": "仪表板",
+    "about": "关于我们",
+    "notFound": "页面未找到",
+    "backToHome": "返回首页"
+  },
+  "navigation": {
+    "sidebar": "侧边栏",
+    "navbar": "导航栏",
+    "home": "首页",
+    "dashboard": "仪表板",
+    "about": "关于我们",
+    "routeNavigator": "路由导航示例",
+    "translationExample": "翻译示例"
+  },
+  "langSwitch": {
+    "title": "语言切换"
+  },
+  "routeNavigator": {
+    "title": "路由导航示例",
+    "description": "此页面演示了使用 JavaScript 导航路由的各种方法。",
+    "currentLanguage": "当前语言",
+    "currentPath": "当前路径",
+    "selectTargetRoute": "选择目标路由",
+    "willNavigateTo": "将导航到",
+    "recommendedMethods": "推荐方法（客户端路由，无页面刷新）",
+    "withParams": "带参数导航",
+    "otherMethods": "其他方法（将刷新页面）",
+    "newTab": "新标签页",
+    "codeExample": "代码示例"
+  },
+  "translationExample": {
+    "title": "翻译示例",
+    "description": "此页面演示了插值和富文本本地化。",
+    "interpolation": {
+      "title": "插值 / 变量替换",
+      "description": "使用 {{variable}} 语法将动态值插入到翻译字符串中。",
+      "greeting": "你好，{{name}}！",
+      "welcomeMessage": "欢迎来到 {{appName}}，{{name}}！您有 {{count}} 条新消息。",
+      "codeExample": "代码示例"
+    },
+    "richText": {
+      "title": "富文本本地化",
+      "description": "在不同语言中突出显示或格式化文本的特定部分。",
+      "highlightExample": "这是一段带有<strong>重要</strong>突出显示单词的文本。",
+      "boldExample": "点击<strong>这里</strong>了解更多关于<em>本地化</em>的信息。",
+      "linkExample": "访问我们的<a href='https://example.com'>网站</a>了解更多信息。",
+      "codeExample": "代码示例"
+    }
+  }
+}
+

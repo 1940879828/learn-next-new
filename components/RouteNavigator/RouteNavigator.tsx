@@ -58,8 +58,7 @@ export const RouteNavigator = () => {
    * 但可以用于某些特殊场景（如需要刷新整个应用状态）
    */
   const navigateWithWindowLocation = (path: string) => {
-    const localizedPath = getLocalizedUrl(path, locale);
-    window.location.href = localizedPath;
+    window.location.href = getLocalizedUrl(path, locale);
   };
 
   /**

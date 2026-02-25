@@ -10,9 +10,9 @@ export {generateStaticParams} from "next-intlayer"
 
 export const generateMetadata = async ({params}:LocalPromiseParams):Promise<Metadata> =>{
   const {locale} = await params
-  const content = getIntlayer("langSwitch",locale)
+  const content = getIntlayer("translations",locale)
   return {
-    title: content.title,
+    title: content.langSwitch.title,
   }
 }
 

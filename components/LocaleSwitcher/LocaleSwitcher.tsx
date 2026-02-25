@@ -4,7 +4,15 @@ import { useState, useRef, useEffect } from "react";
 import type { FC } from "react";
 import { getHTMLTextDir, getLocaleName, getLocalizedUrl } from "intlayer";
 import { useLocale } from "next-intlayer";
-import { Link } from "@/components/Link/Link";
+import NextLink from "next/link";
+
+// 语言名称映射：每个语言显示它自己的名称
+const localeNames: Record<string, string> = {
+  en: "English",
+  fr: "Français",
+  es: "Español",
+  zh: "中文",
+};
 
 export const LocaleSwitcher: FC = () => {
   const { locale, pathWithoutLocale, availableLocales, setLocale } =
@@ -56,7 +64,7 @@ export const LocaleSwitcher: FC = () => {
           />
         </svg>
         <span className="font-medium text-gray-700 dark:text-gray-300">
-          {getLocaleName(locale)}
+          {localeNames[locale] || getLocaleName(locale)}
         </span>
         <svg
           className={`w-4 h-4 text-gray-500 dark:text-gray-400 transition-transform duration-200 ${
@@ -81,7 +89,7 @@ export const LocaleSwitcher: FC = () => {
         <div className="absolute top-full left-0 mt-2 min-w-[200px] bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg overflow-hidden z-50 focus:outline-none">
           <div className="py-1">
             {availableLocales.map((localeItem) => (
-              <Link
+              <NextLink
                 href={getLocalizedUrl(pathWithoutLocale, localeItem)}
                 key={localeItem}
                 aria-current={locale === localeItem ? "page" : undefined}
@@ -107,17 +115,15 @@ export const LocaleSwitcher: FC = () => {
                   {localeItem.toUpperCase()}
                 </span>
 
-                {/* 语言名称（当前语言环境） */}
+                {/* 语言名称（该语言本身的名称） */}
                 <div className="flex-1 flex flex-col">
-                  <span className="font-medium text-sm">
-                    {getLocaleName(localeItem, locale)}
-                  </span>
                   <span
-                    className="text-xs text-gray-500 dark:text-gray-400"
+                    className="font-medium text-sm"
                     dir={getHTMLTextDir(localeItem)}
                     lang={localeItem}
                   >
-                    {getLocaleName(localeItem)}
+                    {localeNames[localeItem] ||
+                      getLocaleName(localeItem, localeItem)}
                   </span>
                 </div>
 
@@ -136,7 +142,7 @@ export const LocaleSwitcher: FC = () => {
                     />
                   </svg>
                 )}
-              </Link>
+              </NextLink>
             ))}
           </div>
         </div>
